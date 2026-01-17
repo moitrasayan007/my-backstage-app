@@ -88,6 +88,12 @@ catalog:
       rules:
         - allow: [Template]
 
+    # EKS Template
+    - type: file
+      target: ../../packages/backend/templates/backstage-eks-template/template.yaml
+      rules:
+        - allow: [Template]
+
     # Local example organizational data
     - type: file
       target: ../../examples/org.yaml

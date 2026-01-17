@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ${{ values.name }}-eks-cluster
+  description: AWS EKS cluster ${{ values.name }}
+  annotations:
+    github.com/project-slug: ${{ values.destination.owner + "/" + values.destination.repo }}
+    aws.amazon.com/eks-cluster-name: ${{ values.name }}
+    aws.amazon.com/region: ${{ values.region }}
+spec:
+  type: infrastructure
+  lifecycle: production
+  owner: platform-team
+  system: kubernetes-platform
